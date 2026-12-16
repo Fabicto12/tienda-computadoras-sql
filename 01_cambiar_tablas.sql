@@ -1,4 +1,4 @@
-CREATE DATABASE tienda_computadoras;
+CREATE DATABASE IF NOT EXISTS tienda_computadoras;
 USE tienda_computadoras;
 
 CREATE TABLE categorias (
